@@ -100,3 +100,4 @@ public class StrengthManager implements ManagementInterface {
         return getTotalCadetStrength();
     }
 }
+
